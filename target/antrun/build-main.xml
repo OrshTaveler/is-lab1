@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <echo message="Deploying WAR to WildFly: /Users/ubica/itma/wildfly-38.0.1.Final/standalone/deployments" />
+    <touch file="/Users/ubica/itma/wildfly-38.0.1.Final/standalone/deployments/lab.war.dodeploy" />
+  </target>
+</project>

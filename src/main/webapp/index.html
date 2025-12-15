@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>HumanBeing Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>HumanBeing Manager</h1>
+    
+    <div class="controls">
+        <button onclick="addNewHuman()">Add New Human</button>
+        <button onclick="addNewCar()">Add New Car</button>
+        <button onclick="ladaKalina()" style="background-color: red;">Lada Kalina Red</button>
+        <button onclick="deleteTothpick()">Delete Toothpickless</button>
+        <input type="number" id="delete-speed" placeholder="Impact speed to delete" style="width: 150px;">
+        <button onclick="deleteByImpactSpeed()" style="background-color: #dc3545;">Delete by Speed</button>
+        <button onclick="clearAllFilters()" style="background-color: #fa06f2;">Clear Filters</button>
+    </div>
+    
+    <h2>Humans</h2>
+    <table id="human-table" class="table-container">
+        <thead>
+            <tr>
+                <th onclick="sortHumanColumn('id')">ID</th>
+                <th onclick="sortHumanColumn('name')">Name</th>
+                <th onclick="sortHumanColumn('coordinates.x')">Coordinates</th>
+                <th onclick="sortHumanColumn('realHero')">Real Hero</th>
+                <th onclick="sortHumanColumn('hasToothpick')">Has Toothpick</th>
+                <th onclick="sortHumanColumn('car.name')">Car</th>
+                <th onclick="sortHumanColumn('mood')">Mood</th>
+                <th onclick="sortHumanColumn('impactSpeed')">Impact Speed</th>
+                <th onclick="sortHumanColumn('soundtrackName')">Soundtrack</th>
+                <th onclick="sortHumanColumn('weaponType')">Weapon</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="human-body">
+        </tbody>
+    </table>
+    
+    <div class="pagination">
+        <button id="prev-human" onclick="prevHumanPage()">Previous</button>
+        <span id="human-page">Page 1</span>
+        <button id="next-human" onclick="nextHumanPage()">Next</button>
+    </div>
+    
+    <h2>Cars</h2>
+    <table id="car-table" class="table-container">
+        <thead>
+            <tr>
+                <th onclick="sortCarColumn('id')">ID</th>
+                <th onclick="sortCarColumn('cool')">Cool</th>
+                <th onclick="sortCarColumn('color')">Color</th>
+                <th onclick="sortCarColumn('name')">Name</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="car-body">
+        </tbody>
+    </table>
+    
+    <div class="pagination">
+        <button id="prev-car" onclick="prevCarPage()">Previous</button>
+        <span id="car-page">Page 1</span>
+        <button id="next-car" onclick="nextCarPage()">Next</button>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

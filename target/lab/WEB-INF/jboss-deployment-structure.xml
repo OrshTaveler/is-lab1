@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jboss-deployment-structure xmlns="urn:jboss:deployment-structure:1.3">
+    <deployment>
+        <!-- 1. ИСКЛЮЧАЕМ проблемные системные модули -->
+        <exclusions>
+            <module name="io.undertow.websocket.jsr" />
+        </exclusions>
+        <!-- 2. Добавляем зависимости, которые БУДЕМ использовать -->
+        <dependencies>
+            <module name="io.undertow.core" />
+            <module name="org.jboss.logging" />
+            <module name="jakarta.websocket.api" />
+        </dependencies>
+    </deployment>
+</jboss-deployment-structure>

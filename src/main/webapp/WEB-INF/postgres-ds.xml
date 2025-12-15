@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datasources xmlns="http://www.jboss.org/ironjacamar/schema">
+    <datasource jndi-name="java:jboss/datasources/PostgreSQLDS" 
+                pool-name="PostgreSQLPool" enabled="true">
+        <connection-url>jdbc:postgresql://localhost:5432/studs</connection-url>
+        <driver>postgresql</driver>
+        <security>
+            <user-name>s409801</user-name>
+            <password>kQqO0kPMqVqGT162</password>
+        </security>
+        <validation>
+            <check-valid-connection-sql>SELECT 1</check-valid-connection-sql>
+        </validation>
+    </datasource>
+</datasources>
